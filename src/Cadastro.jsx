@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
 import './Cadastro.css';
-import imagemLogin from './assets/Wallpaper.png'
+import imagemLogin from './assets/wallpaper.png'
 
 export default function Cadastro(){
     const navigate = useNavigate()
